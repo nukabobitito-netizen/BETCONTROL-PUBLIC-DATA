@@ -1,14 +1,7 @@
-# BETCONTROL — ranking PREMATCH Bet365
+# BETCONTROL — dane publiczne
 
-Publiczne dane: `bet365_prematch_ranking.json`.
+Repozytorium zawiera wybrane dane publikowane przez BETCONTROL.
 
-## Integracja ze stroną Flask
+Serwis: https://betcontrol.pl/
 
-Plik `betcontrol_prematch.py` w tym repozytorium to samodzielny Blueprint Flask. Skopiuj go do katalogu aplikacji na bot.oazamody.pl i zarejestruj:
-
-```python
-from betcontrol_prematch import prematch_bp
-app.register_blueprint(prematch_bp)
-```
-
-Adres rankingu: `/ranking-prematch`. Dane są pobierane z publicznego JSON w GitHub, bez dodatkowych wywołań PulseScore. Cache trwa 5 minut; awaria pobierania zwraca informację o niedostępności, a nie fikcyjne wyniki. Nie wymaga tokenu GitHub.
+Dane mają charakter informacyjny i mogą być aktualizowane z opóźnieniem.
