@@ -1,120 +1,6 @@
 {
-  "created_at": "2026-12-21T03:42:37.336490+00:00",
+  "created_at": "2026-12-21T04:42:38.475352+00:00",
   "events": {
-    "206344755": {
-      "eventId": "206344755",
-      "sport": "soccer",
-      "home": "Broki",
-      "away": "Robin Hood FC",
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 9.5,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.2,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206535316": {
-      "eventId": "206535316",
-      "sport": "basketball",
-      "home": "Cal State Fullerton",
-      "away": "Utah Tech",
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.19,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 4.55,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206537493": {
-      "eventId": "206537493",
-      "sport": "basketball",
-      "home": "Texas (W)",
-      "away": "UCLA (W)",
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.19,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 4.5,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206537536": {
-      "eventId": "206537536",
-      "sport": "basketball",
-      "home": "Clemson (W)",
-      "away": "Louisville (W)",
-      "startTime": "2026-12-20T22:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 8.0,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.075,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206540989": {
-      "eventId": "206540989",
-      "sport": "volleyball",
-      "home": "CD Stout Vina",
-      "away": "Stadio Italiano",
-      "startTime": "2026-12-20T22:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.25,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.5714,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206443837": {
-      "eventId": "206443837",
-      "sport": "darts",
-      "home": "Jermaine Wattimena",
-      "away": "Ricky Evans",
-      "startTime": "2026-12-20T22:15:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.4,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 3.0,
-          "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
     "206345232": {
       "eventId": "206345232",
       "sport": "soccer",
@@ -1235,141 +1121,66 @@
           "price_source": "selection.odds"
         }
       }
+    },
+    "206528796": {
+      "eventId": "206528796",
+      "sport": "basketball",
+      "home": "National Taiwan Uni of Science and Tech",
+      "away": "CTBC Business School",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.3125,
+          "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.2,
+          "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206574545": {
+      "eventId": "206574545",
+      "sport": "tennis",
+      "home": "Sevil Yuldasheva",
+      "away": "Hiroko Kuwata",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.375,
+          "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.5333,
+          "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206574552": {
+      "eventId": "206574552",
+      "sport": "tennis",
+      "home": "Yashaswini Panwar",
+      "away": "Prathyusha Rachapudi",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.2857,
+          "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.5,
+          "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+          "price_source": "selection.odds"
+        }
+      }
     }
   },
   "selections": {
-    "206344755:HOME": {
-      "eventId": "206344755",
-      "sport": "soccer",
-      "home": "Broki",
-      "away": "Robin Hood FC",
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 9.5,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206344755:AWAY": {
-      "eventId": "206344755",
-      "sport": "soccer",
-      "home": "Broki",
-      "away": "Robin Hood FC",
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.2,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206535316:HOME": {
-      "eventId": "206535316",
-      "sport": "basketball",
-      "home": "Cal State Fullerton",
-      "away": "Utah Tech",
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.19,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206535316:AWAY": {
-      "eventId": "206535316",
-      "sport": "basketball",
-      "home": "Cal State Fullerton",
-      "away": "Utah Tech",
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 4.55,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206537493:HOME": {
-      "eventId": "206537493",
-      "sport": "basketball",
-      "home": "Texas (W)",
-      "away": "UCLA (W)",
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.19,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206537493:AWAY": {
-      "eventId": "206537493",
-      "sport": "basketball",
-      "home": "Texas (W)",
-      "away": "UCLA (W)",
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 4.5,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206537536:HOME": {
-      "eventId": "206537536",
-      "sport": "basketball",
-      "home": "Clemson (W)",
-      "away": "Louisville (W)",
-      "startTime": "2026-12-20T22:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 8.0,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206537536:AWAY": {
-      "eventId": "206537536",
-      "sport": "basketball",
-      "home": "Clemson (W)",
-      "away": "Louisville (W)",
-      "startTime": "2026-12-20T22:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.075,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206540989:HOME": {
-      "eventId": "206540989",
-      "sport": "volleyball",
-      "home": "CD Stout Vina",
-      "away": "Stadio Italiano",
-      "startTime": "2026-12-20T22:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.25,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206540989:AWAY": {
-      "eventId": "206540989",
-      "sport": "volleyball",
-      "home": "CD Stout Vina",
-      "away": "Stadio Italiano",
-      "startTime": "2026-12-20T22:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.5714,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206443837:HOME": {
-      "eventId": "206443837",
-      "sport": "darts",
-      "home": "Jermaine Wattimena",
-      "away": "Ricky Evans",
-      "startTime": "2026-12-20T22:15:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.4,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
-    "206443837:AWAY": {
-      "eventId": "206443837",
-      "sport": "darts",
-      "home": "Jermaine Wattimena",
-      "away": "Ricky Evans",
-      "startTime": "2026-12-20T22:15:00+00:00",
-      "selection": "AWAY",
-      "baseline": 3.0,
-      "recorded_at": "2026-12-20T19:42:43.820356+00:00",
-      "price_source": "selection.odds"
-    },
     "206345232:HOME": {
       "eventId": "206345232",
       "sport": "soccer",
@@ -2666,6 +2477,72 @@
       "selection": "AWAY",
       "baseline": 1.3636,
       "recorded_at": "2026-12-21T03:42:37.336490+00:00",
+      "price_source": "selection.odds"
+    },
+    "206528796:HOME": {
+      "eventId": "206528796",
+      "sport": "basketball",
+      "home": "National Taiwan Uni of Science and Tech",
+      "away": "CTBC Business School",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.3125,
+      "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+      "price_source": "selection.odds"
+    },
+    "206528796:AWAY": {
+      "eventId": "206528796",
+      "sport": "basketball",
+      "home": "National Taiwan Uni of Science and Tech",
+      "away": "CTBC Business School",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.2,
+      "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+      "price_source": "selection.odds"
+    },
+    "206574545:HOME": {
+      "eventId": "206574545",
+      "sport": "tennis",
+      "home": "Sevil Yuldasheva",
+      "away": "Hiroko Kuwata",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.375,
+      "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+      "price_source": "selection.odds"
+    },
+    "206574545:AWAY": {
+      "eventId": "206574545",
+      "sport": "tennis",
+      "home": "Sevil Yuldasheva",
+      "away": "Hiroko Kuwata",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.5333,
+      "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+      "price_source": "selection.odds"
+    },
+    "206574552:HOME": {
+      "eventId": "206574552",
+      "sport": "tennis",
+      "home": "Yashaswini Panwar",
+      "away": "Prathyusha Rachapudi",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.2857,
+      "recorded_at": "2026-12-21T04:42:38.475352+00:00",
+      "price_source": "selection.odds"
+    },
+    "206574552:AWAY": {
+      "eventId": "206574552",
+      "sport": "tennis",
+      "home": "Yashaswini Panwar",
+      "away": "Prathyusha Rachapudi",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.5,
+      "recorded_at": "2026-12-21T04:42:38.475352+00:00",
       "price_source": "selection.odds"
     }
   }
