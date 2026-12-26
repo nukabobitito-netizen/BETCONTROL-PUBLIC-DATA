@@ -1,44 +1,6 @@
 {
-  "created_at": "2026-12-26T08:43:50.982735+00:00",
+  "created_at": "2026-12-26T09:43:56.299264+00:00",
   "events": {
-    "199419326": {
-      "eventId": "199419326",
-      "sport": "basketball",
-      "home": "DEN Nuggets",
-      "away": "GS Warriors",
-      "startTime": "2026-12-26T03:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.5405,
-          "recorded_at": "2026-12-26T00:43:45.948168+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.55,
-          "recorded_at": "2026-12-26T00:43:45.948168+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206829596": {
-      "eventId": "206829596",
-      "sport": "tennis",
-      "home": "Riko Ueda",
-      "away": "Ayana Yaguchi",
-      "startTime": "2026-12-26T03:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.1,
-          "recorded_at": "2026-12-26T00:43:45.948168+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 6.5,
-          "recorded_at": "2026-12-26T00:43:45.948168+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
     "206685401": {
       "eventId": "206685401",
       "sport": "soccer",
@@ -2850,53 +2812,997 @@
           "price_source": "selection.odds"
         }
       }
+    },
+    "206826592": {
+      "eventId": "206826592",
+      "sport": "soccer",
+      "home": "Czechia (Haiko)",
+      "away": "Norway (Fireline)",
+      "startTime": "2026-12-26T09:51:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.75,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.8,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206826590": {
+      "eventId": "206826590",
+      "sport": "soccer",
+      "home": "Netherlands (Kril)",
+      "away": "Germany (alosdvxl)",
+      "startTime": "2026-12-26T09:51:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.5,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.8,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206837847": {
+      "eventId": "206837847",
+      "sport": "soccer",
+      "home": "PSG (CHAOS)",
+      "away": "Bayern (SPARTAN)",
+      "startTime": "2026-12-26T09:53:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.3,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.625,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206837849": {
+      "eventId": "206837849",
+      "sport": "soccer",
+      "home": "Germany (CRUSADER)",
+      "away": "France (HORIZON)",
+      "startTime": "2026-12-26T09:57:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.25,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.625,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206837852": {
+      "eventId": "206837852",
+      "sport": "soccer",
+      "home": "Spain (PLUTO)",
+      "away": "Portugal (MAGICIAN)",
+      "startTime": "2026-12-26T10:12:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.625,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.15,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206826596": {
+      "eventId": "206826596",
+      "sport": "soccer",
+      "home": "FC Porto (Kril)",
+      "away": "Roma (vladl3n)",
+      "startTime": "2026-12-26T10:20:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.6154,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.9,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206826594": {
+      "eventId": "206826594",
+      "sport": "soccer",
+      "home": "Aston Villa (Haiko)",
+      "away": "Fenerbahce (alosdvxl)",
+      "startTime": "2026-12-26T10:20:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.75,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.8,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206837857": {
+      "eventId": "206837857",
+      "sport": "soccer",
+      "home": "France (HORIZON)",
+      "away": "Spain (PLUTO)",
+      "startTime": "2026-12-26T10:27:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.55,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.2,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206689865": {
+      "eventId": "206689865",
+      "sport": "soccer",
+      "home": "Al Jubail Club",
+      "away": "Al Shoalah",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 3.4,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.95,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206641191": {
+      "eventId": "206641191",
+      "sport": "soccer",
+      "home": "Garudayaksa",
+      "away": "Isenmulang Kalteng FC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.95,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.4,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206644761": {
+      "eventId": "206644761",
+      "sport": "soccer",
+      "home": "Persijap Jepara",
+      "away": "PSM Makassar",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 4.1,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.7273,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206734215": {
+      "eventId": "206734215",
+      "sport": "soccer",
+      "home": "Port FC",
+      "away": "Uthai Thani FC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.4,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 5.5,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "205878875": {
+      "eventId": "205878875",
+      "sport": "soccer",
+      "home": "Barry Town",
+      "away": "Penybont",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 4.0,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.6667,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206685782": {
+      "eventId": "206685782",
+      "sport": "soccer",
+      "home": "Shaggar City",
+      "away": "Welwalo Adigrat",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.25,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.2,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206641178": {
+      "eventId": "206641178",
+      "sport": "soccer",
+      "home": "PSS Sleman",
+      "away": "Persija Jakarta",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 6.5,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.3636,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206734360": {
+      "eventId": "206734360",
+      "sport": "soccer",
+      "home": "Muang Thong United",
+      "away": "Chanthaburi FC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.6154,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 4.5,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206749128": {
+      "eventId": "206749128",
+      "sport": "soccer",
+      "home": "FUS Rabat (W)",
+      "away": "WAC Casablanca (W)",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.15,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.8,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206690287": {
+      "eventId": "206690287",
+      "sport": "soccer",
+      "home": "Goztepe U19",
+      "away": "Corum FK U19",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.1429,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 15.0,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206637450": {
+      "eventId": "206637450",
+      "sport": "soccer",
+      "home": "Cong An HCMC",
+      "away": "Dong Nai City",
+      "startTime": "2026-12-26T12:15:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.3636,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 6.25,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206689871": {
+      "eventId": "206689871",
+      "sport": "soccer",
+      "home": "Al-Arabi Al-Saudi",
+      "away": "Al-Rawdhah Club",
+      "startTime": "2026-12-26T12:25:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.2,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.7,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206689868": {
+      "eventId": "206689868",
+      "sport": "soccer",
+      "home": "Al Lewaa",
+      "away": "Jubbah",
+      "startTime": "2026-12-26T12:25:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.65,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 4.5,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "204741943": {
+      "eventId": "204741943",
+      "sport": "soccer",
+      "home": "Club Brugge",
+      "away": "Charleroi",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.3333,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 7.5,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206641818": {
+      "eventId": "206641818",
+      "sport": "soccer",
+      "home": "KS Sopoti Librazhd",
+      "away": "Pogradeci",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 8.5,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.25,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206671009": {
+      "eventId": "206671009",
+      "sport": "soccer",
+      "home": "Bylis Ballsh",
+      "away": "KS Korabi Peshkopi",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.38,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 6.0,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206671005": {
+      "eventId": "206671005",
+      "sport": "soccer",
+      "home": "KS Burreli",
+      "away": "KF Iliria Fushe-Kruje",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.8,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.3,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206627085": {
+      "eventId": "206627085",
+      "sport": "soccer",
+      "home": "KS Besa Kevaje",
+      "away": "FK Kukesi",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.1667,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 15.0,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206627084": {
+      "eventId": "206627084",
+      "sport": "soccer",
+      "home": "Muang Loei United",
+      "away": "Maha Sarakham SBT",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.2,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.75,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206761204": {
+      "eventId": "206761204",
+      "sport": "soccer",
+      "home": "Mekelakeya",
+      "away": "Hadiya Hossana",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.8333,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 4.2,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206262227": {
+      "eventId": "206262227",
+      "sport": "soccer",
+      "home": "Aldershot",
+      "away": "Woking",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 3.4,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.85,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206256356": {
+      "eventId": "206256356",
+      "sport": "soccer",
+      "home": "Bolton",
+      "away": "Burnley",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.25,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.8,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206256363": {
+      "eventId": "206256363",
+      "sport": "soccer",
+      "home": "Sheff Utd",
+      "away": "Middlesbrough",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 3.4,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.1,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206262672": {
+      "eventId": "206262672",
+      "sport": "soccer",
+      "home": "Hebburn Town",
+      "away": "South Shields",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 4.2,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.6,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206262230": {
+      "eventId": "206262230",
+      "sport": "soccer",
+      "home": "Eastleigh",
+      "away": "Worthing",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.7,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.2,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206723969": {
+      "eventId": "206723969",
+      "sport": "soccer",
+      "home": "Chiangrai United",
+      "away": "Rayong FC",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.85,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.6,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "205121578": {
+      "eventId": "205121578",
+      "sport": "soccer",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.1,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.4,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206699147": {
+      "eventId": "206699147",
+      "sport": "soccer",
+      "home": "Alexandria Petroleum",
+      "away": "Talayie Alaistul",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.0,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.6,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206699144": {
+      "eventId": "206699144",
+      "sport": "soccer",
+      "home": "Al Olympi",
+      "away": "Raya Sporting FC",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.3,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.0,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206700284": {
+      "eventId": "206700284",
+      "sport": "soccer",
+      "home": "Sporting Delingat City",
+      "away": "Gezira SC",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.5714,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 5.75,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206751148": {
+      "eventId": "206751148",
+      "sport": "soccer",
+      "home": "Debre Birhan Ketema",
+      "away": "Batu Ketema",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 3.9,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.8,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206835134": {
+      "eventId": "206835134",
+      "sport": "soccer",
+      "home": "Samanod",
+      "away": "MS Aga",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.95,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.4,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206738001": {
+      "eventId": "206738001",
+      "sport": "soccer",
+      "home": "Ethiopia Nigd Bank",
+      "away": "Wolaita Dicha",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 3.6,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.15,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206643818": {
+      "eventId": "206643818",
+      "sport": "soccer",
+      "home": "Jerash",
+      "away": "Al Sharq",
+      "startTime": "2026-12-26T12:40:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.45,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.5,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206839439": {
+      "eventId": "206839439",
+      "sport": "basketball",
+      "home": "BKN Nets (LION)",
+      "away": "CHI Bulls (ALUCARD)",
+      "startTime": "2026-12-26T09:47:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.15,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.6061,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206631003": {
+      "eventId": "206631003",
+      "sport": "basketball",
+      "home": "Orbi",
+      "away": "TSU",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.2857,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.35,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206630639": {
+      "eventId": "206630639",
+      "sport": "basketball",
+      "home": "Hong Kong Golden Bulls",
+      "away": "Jiangsu Yannan Suke",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.5556,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.3,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206685114": {
+      "eventId": "206685114",
+      "sport": "basketball",
+      "home": "Sunrise Youngsters",
+      "away": "Johor Southern Tigers BC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 4.4,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.1818,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206630931": {
+      "eventId": "206630931",
+      "sport": "basketball",
+      "home": "iLab Basketbol",
+      "away": "Kecioren Belediyesi Baglum",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.7407,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.9524,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206561247": {
+      "eventId": "206561247",
+      "sport": "basketball",
+      "home": "Galatasaray",
+      "away": "Turk Telekom",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.4762,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.55,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206823780": {
+      "eventId": "206823780",
+      "sport": "volleyball",
+      "home": "Tre Bac Ninh (W)",
+      "away": "Tre Binh Chung Thong Tin-Bd 19 (W)",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.1111,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 6.0,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206784907": {
+      "eventId": "206784907",
+      "sport": "volleyball",
+      "home": "Al Habbaniyah",
+      "away": "Al Numaniyah",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.75,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.4,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206575317": {
+      "eventId": "206575317",
+      "sport": "volleyball",
+      "home": "Kaisar Kyzylorda",
+      "away": "Ulytau",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.4,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.75,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206253210": {
+      "eventId": "206253210",
+      "sport": "handball",
+      "home": "IK Savehof",
+      "away": "Alingsas HK",
+      "startTime": "2026-12-26T12:15:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.35,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 4.0,
+          "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+          "price_source": "selection.odds"
+        }
+      }
     }
   },
   "selections": {
-    "199419326:HOME": {
-      "eventId": "199419326",
-      "sport": "basketball",
-      "home": "DEN Nuggets",
-      "away": "GS Warriors",
-      "startTime": "2026-12-26T03:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.5405,
-      "recorded_at": "2026-12-26T00:43:45.948168+00:00",
-      "price_source": "selection.odds"
-    },
-    "199419326:AWAY": {
-      "eventId": "199419326",
-      "sport": "basketball",
-      "home": "DEN Nuggets",
-      "away": "GS Warriors",
-      "startTime": "2026-12-26T03:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.55,
-      "recorded_at": "2026-12-26T00:43:45.948168+00:00",
-      "price_source": "selection.odds"
-    },
-    "206829596:HOME": {
-      "eventId": "206829596",
-      "sport": "tennis",
-      "home": "Riko Ueda",
-      "away": "Ayana Yaguchi",
-      "startTime": "2026-12-26T03:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.1,
-      "recorded_at": "2026-12-26T00:43:45.948168+00:00",
-      "price_source": "selection.odds"
-    },
-    "206829596:AWAY": {
-      "eventId": "206829596",
-      "sport": "tennis",
-      "home": "Riko Ueda",
-      "away": "Ayana Yaguchi",
-      "startTime": "2026-12-26T03:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 6.5,
-      "recorded_at": "2026-12-26T00:43:45.948168+00:00",
-      "price_source": "selection.odds"
-    },
     "206685401:HOME": {
       "eventId": "206685401",
       "sport": "soccer",
@@ -6151,6 +7057,1150 @@
       "selection": "AWAY",
       "baseline": 7.5,
       "recorded_at": "2026-12-26T08:43:50.982735+00:00",
+      "price_source": "selection.odds"
+    },
+    "206826592:HOME": {
+      "eventId": "206826592",
+      "sport": "soccer",
+      "home": "Czechia (Haiko)",
+      "away": "Norway (Fireline)",
+      "startTime": "2026-12-26T09:51:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.75,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206826592:AWAY": {
+      "eventId": "206826592",
+      "sport": "soccer",
+      "home": "Czechia (Haiko)",
+      "away": "Norway (Fireline)",
+      "startTime": "2026-12-26T09:51:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.8,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206826590:HOME": {
+      "eventId": "206826590",
+      "sport": "soccer",
+      "home": "Netherlands (Kril)",
+      "away": "Germany (alosdvxl)",
+      "startTime": "2026-12-26T09:51:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.5,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206826590:AWAY": {
+      "eventId": "206826590",
+      "sport": "soccer",
+      "home": "Netherlands (Kril)",
+      "away": "Germany (alosdvxl)",
+      "startTime": "2026-12-26T09:51:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.8,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206837847:HOME": {
+      "eventId": "206837847",
+      "sport": "soccer",
+      "home": "PSG (CHAOS)",
+      "away": "Bayern (SPARTAN)",
+      "startTime": "2026-12-26T09:53:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.3,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206837847:AWAY": {
+      "eventId": "206837847",
+      "sport": "soccer",
+      "home": "PSG (CHAOS)",
+      "away": "Bayern (SPARTAN)",
+      "startTime": "2026-12-26T09:53:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.625,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206837849:HOME": {
+      "eventId": "206837849",
+      "sport": "soccer",
+      "home": "Germany (CRUSADER)",
+      "away": "France (HORIZON)",
+      "startTime": "2026-12-26T09:57:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.25,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206837849:AWAY": {
+      "eventId": "206837849",
+      "sport": "soccer",
+      "home": "Germany (CRUSADER)",
+      "away": "France (HORIZON)",
+      "startTime": "2026-12-26T09:57:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.625,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206837852:HOME": {
+      "eventId": "206837852",
+      "sport": "soccer",
+      "home": "Spain (PLUTO)",
+      "away": "Portugal (MAGICIAN)",
+      "startTime": "2026-12-26T10:12:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.625,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206837852:AWAY": {
+      "eventId": "206837852",
+      "sport": "soccer",
+      "home": "Spain (PLUTO)",
+      "away": "Portugal (MAGICIAN)",
+      "startTime": "2026-12-26T10:12:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.15,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206826596:HOME": {
+      "eventId": "206826596",
+      "sport": "soccer",
+      "home": "FC Porto (Kril)",
+      "away": "Roma (vladl3n)",
+      "startTime": "2026-12-26T10:20:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.6154,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206826596:AWAY": {
+      "eventId": "206826596",
+      "sport": "soccer",
+      "home": "FC Porto (Kril)",
+      "away": "Roma (vladl3n)",
+      "startTime": "2026-12-26T10:20:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.9,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206826594:HOME": {
+      "eventId": "206826594",
+      "sport": "soccer",
+      "home": "Aston Villa (Haiko)",
+      "away": "Fenerbahce (alosdvxl)",
+      "startTime": "2026-12-26T10:20:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.75,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206826594:AWAY": {
+      "eventId": "206826594",
+      "sport": "soccer",
+      "home": "Aston Villa (Haiko)",
+      "away": "Fenerbahce (alosdvxl)",
+      "startTime": "2026-12-26T10:20:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.8,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206837857:HOME": {
+      "eventId": "206837857",
+      "sport": "soccer",
+      "home": "France (HORIZON)",
+      "away": "Spain (PLUTO)",
+      "startTime": "2026-12-26T10:27:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.55,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206837857:AWAY": {
+      "eventId": "206837857",
+      "sport": "soccer",
+      "home": "France (HORIZON)",
+      "away": "Spain (PLUTO)",
+      "startTime": "2026-12-26T10:27:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.2,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206689865:HOME": {
+      "eventId": "206689865",
+      "sport": "soccer",
+      "home": "Al Jubail Club",
+      "away": "Al Shoalah",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 3.4,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206689865:AWAY": {
+      "eventId": "206689865",
+      "sport": "soccer",
+      "home": "Al Jubail Club",
+      "away": "Al Shoalah",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.95,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206641191:HOME": {
+      "eventId": "206641191",
+      "sport": "soccer",
+      "home": "Garudayaksa",
+      "away": "Isenmulang Kalteng FC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.95,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206641191:AWAY": {
+      "eventId": "206641191",
+      "sport": "soccer",
+      "home": "Garudayaksa",
+      "away": "Isenmulang Kalteng FC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.4,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206644761:HOME": {
+      "eventId": "206644761",
+      "sport": "soccer",
+      "home": "Persijap Jepara",
+      "away": "PSM Makassar",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 4.1,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206644761:AWAY": {
+      "eventId": "206644761",
+      "sport": "soccer",
+      "home": "Persijap Jepara",
+      "away": "PSM Makassar",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.7273,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206734215:HOME": {
+      "eventId": "206734215",
+      "sport": "soccer",
+      "home": "Port FC",
+      "away": "Uthai Thani FC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.4,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206734215:AWAY": {
+      "eventId": "206734215",
+      "sport": "soccer",
+      "home": "Port FC",
+      "away": "Uthai Thani FC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 5.5,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "205878875:HOME": {
+      "eventId": "205878875",
+      "sport": "soccer",
+      "home": "Barry Town",
+      "away": "Penybont",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 4.0,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "205878875:AWAY": {
+      "eventId": "205878875",
+      "sport": "soccer",
+      "home": "Barry Town",
+      "away": "Penybont",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.6667,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206685782:HOME": {
+      "eventId": "206685782",
+      "sport": "soccer",
+      "home": "Shaggar City",
+      "away": "Welwalo Adigrat",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.25,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206685782:AWAY": {
+      "eventId": "206685782",
+      "sport": "soccer",
+      "home": "Shaggar City",
+      "away": "Welwalo Adigrat",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.2,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206641178:HOME": {
+      "eventId": "206641178",
+      "sport": "soccer",
+      "home": "PSS Sleman",
+      "away": "Persija Jakarta",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 6.5,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206641178:AWAY": {
+      "eventId": "206641178",
+      "sport": "soccer",
+      "home": "PSS Sleman",
+      "away": "Persija Jakarta",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.3636,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206734360:HOME": {
+      "eventId": "206734360",
+      "sport": "soccer",
+      "home": "Muang Thong United",
+      "away": "Chanthaburi FC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.6154,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206734360:AWAY": {
+      "eventId": "206734360",
+      "sport": "soccer",
+      "home": "Muang Thong United",
+      "away": "Chanthaburi FC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 4.5,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206749128:HOME": {
+      "eventId": "206749128",
+      "sport": "soccer",
+      "home": "FUS Rabat (W)",
+      "away": "WAC Casablanca (W)",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.15,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206749128:AWAY": {
+      "eventId": "206749128",
+      "sport": "soccer",
+      "home": "FUS Rabat (W)",
+      "away": "WAC Casablanca (W)",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.8,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206690287:HOME": {
+      "eventId": "206690287",
+      "sport": "soccer",
+      "home": "Goztepe U19",
+      "away": "Corum FK U19",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.1429,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206690287:AWAY": {
+      "eventId": "206690287",
+      "sport": "soccer",
+      "home": "Goztepe U19",
+      "away": "Corum FK U19",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 15.0,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206637450:HOME": {
+      "eventId": "206637450",
+      "sport": "soccer",
+      "home": "Cong An HCMC",
+      "away": "Dong Nai City",
+      "startTime": "2026-12-26T12:15:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.3636,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206637450:AWAY": {
+      "eventId": "206637450",
+      "sport": "soccer",
+      "home": "Cong An HCMC",
+      "away": "Dong Nai City",
+      "startTime": "2026-12-26T12:15:00+00:00",
+      "selection": "AWAY",
+      "baseline": 6.25,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206689871:HOME": {
+      "eventId": "206689871",
+      "sport": "soccer",
+      "home": "Al-Arabi Al-Saudi",
+      "away": "Al-Rawdhah Club",
+      "startTime": "2026-12-26T12:25:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.2,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206689871:AWAY": {
+      "eventId": "206689871",
+      "sport": "soccer",
+      "home": "Al-Arabi Al-Saudi",
+      "away": "Al-Rawdhah Club",
+      "startTime": "2026-12-26T12:25:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.7,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206689868:HOME": {
+      "eventId": "206689868",
+      "sport": "soccer",
+      "home": "Al Lewaa",
+      "away": "Jubbah",
+      "startTime": "2026-12-26T12:25:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.65,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206689868:AWAY": {
+      "eventId": "206689868",
+      "sport": "soccer",
+      "home": "Al Lewaa",
+      "away": "Jubbah",
+      "startTime": "2026-12-26T12:25:00+00:00",
+      "selection": "AWAY",
+      "baseline": 4.5,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "204741943:HOME": {
+      "eventId": "204741943",
+      "sport": "soccer",
+      "home": "Club Brugge",
+      "away": "Charleroi",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.3333,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "204741943:AWAY": {
+      "eventId": "204741943",
+      "sport": "soccer",
+      "home": "Club Brugge",
+      "away": "Charleroi",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 7.5,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206641818:HOME": {
+      "eventId": "206641818",
+      "sport": "soccer",
+      "home": "KS Sopoti Librazhd",
+      "away": "Pogradeci",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 8.5,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206641818:AWAY": {
+      "eventId": "206641818",
+      "sport": "soccer",
+      "home": "KS Sopoti Librazhd",
+      "away": "Pogradeci",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.25,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206671009:HOME": {
+      "eventId": "206671009",
+      "sport": "soccer",
+      "home": "Bylis Ballsh",
+      "away": "KS Korabi Peshkopi",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.38,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206671009:AWAY": {
+      "eventId": "206671009",
+      "sport": "soccer",
+      "home": "Bylis Ballsh",
+      "away": "KS Korabi Peshkopi",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 6.0,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206671005:HOME": {
+      "eventId": "206671005",
+      "sport": "soccer",
+      "home": "KS Burreli",
+      "away": "KF Iliria Fushe-Kruje",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.8,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206671005:AWAY": {
+      "eventId": "206671005",
+      "sport": "soccer",
+      "home": "KS Burreli",
+      "away": "KF Iliria Fushe-Kruje",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.3,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206627085:HOME": {
+      "eventId": "206627085",
+      "sport": "soccer",
+      "home": "KS Besa Kevaje",
+      "away": "FK Kukesi",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.1667,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206627085:AWAY": {
+      "eventId": "206627085",
+      "sport": "soccer",
+      "home": "KS Besa Kevaje",
+      "away": "FK Kukesi",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 15.0,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206627084:HOME": {
+      "eventId": "206627084",
+      "sport": "soccer",
+      "home": "Muang Loei United",
+      "away": "Maha Sarakham SBT",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.2,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206627084:AWAY": {
+      "eventId": "206627084",
+      "sport": "soccer",
+      "home": "Muang Loei United",
+      "away": "Maha Sarakham SBT",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.75,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206761204:HOME": {
+      "eventId": "206761204",
+      "sport": "soccer",
+      "home": "Mekelakeya",
+      "away": "Hadiya Hossana",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.8333,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206761204:AWAY": {
+      "eventId": "206761204",
+      "sport": "soccer",
+      "home": "Mekelakeya",
+      "away": "Hadiya Hossana",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 4.2,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206262227:HOME": {
+      "eventId": "206262227",
+      "sport": "soccer",
+      "home": "Aldershot",
+      "away": "Woking",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 3.4,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206262227:AWAY": {
+      "eventId": "206262227",
+      "sport": "soccer",
+      "home": "Aldershot",
+      "away": "Woking",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.85,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206256356:HOME": {
+      "eventId": "206256356",
+      "sport": "soccer",
+      "home": "Bolton",
+      "away": "Burnley",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.25,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206256356:AWAY": {
+      "eventId": "206256356",
+      "sport": "soccer",
+      "home": "Bolton",
+      "away": "Burnley",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.8,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206256363:HOME": {
+      "eventId": "206256363",
+      "sport": "soccer",
+      "home": "Sheff Utd",
+      "away": "Middlesbrough",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 3.4,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206256363:AWAY": {
+      "eventId": "206256363",
+      "sport": "soccer",
+      "home": "Sheff Utd",
+      "away": "Middlesbrough",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.1,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206262672:HOME": {
+      "eventId": "206262672",
+      "sport": "soccer",
+      "home": "Hebburn Town",
+      "away": "South Shields",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 4.2,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206262672:AWAY": {
+      "eventId": "206262672",
+      "sport": "soccer",
+      "home": "Hebburn Town",
+      "away": "South Shields",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.6,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206262230:HOME": {
+      "eventId": "206262230",
+      "sport": "soccer",
+      "home": "Eastleigh",
+      "away": "Worthing",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.7,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206262230:AWAY": {
+      "eventId": "206262230",
+      "sport": "soccer",
+      "home": "Eastleigh",
+      "away": "Worthing",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.2,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206723969:HOME": {
+      "eventId": "206723969",
+      "sport": "soccer",
+      "home": "Chiangrai United",
+      "away": "Rayong FC",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.85,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206723969:AWAY": {
+      "eventId": "206723969",
+      "sport": "soccer",
+      "home": "Chiangrai United",
+      "away": "Rayong FC",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.6,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "205121578:HOME": {
+      "eventId": "205121578",
+      "sport": "soccer",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.1,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "205121578:AWAY": {
+      "eventId": "205121578",
+      "sport": "soccer",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.4,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206699147:HOME": {
+      "eventId": "206699147",
+      "sport": "soccer",
+      "home": "Alexandria Petroleum",
+      "away": "Talayie Alaistul",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.0,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206699147:AWAY": {
+      "eventId": "206699147",
+      "sport": "soccer",
+      "home": "Alexandria Petroleum",
+      "away": "Talayie Alaistul",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.6,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206699144:HOME": {
+      "eventId": "206699144",
+      "sport": "soccer",
+      "home": "Al Olympi",
+      "away": "Raya Sporting FC",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.3,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206699144:AWAY": {
+      "eventId": "206699144",
+      "sport": "soccer",
+      "home": "Al Olympi",
+      "away": "Raya Sporting FC",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.0,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206700284:HOME": {
+      "eventId": "206700284",
+      "sport": "soccer",
+      "home": "Sporting Delingat City",
+      "away": "Gezira SC",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.5714,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206700284:AWAY": {
+      "eventId": "206700284",
+      "sport": "soccer",
+      "home": "Sporting Delingat City",
+      "away": "Gezira SC",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 5.75,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206751148:HOME": {
+      "eventId": "206751148",
+      "sport": "soccer",
+      "home": "Debre Birhan Ketema",
+      "away": "Batu Ketema",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 3.9,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206751148:AWAY": {
+      "eventId": "206751148",
+      "sport": "soccer",
+      "home": "Debre Birhan Ketema",
+      "away": "Batu Ketema",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.8,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206835134:HOME": {
+      "eventId": "206835134",
+      "sport": "soccer",
+      "home": "Samanod",
+      "away": "MS Aga",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.95,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206835134:AWAY": {
+      "eventId": "206835134",
+      "sport": "soccer",
+      "home": "Samanod",
+      "away": "MS Aga",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.4,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206738001:HOME": {
+      "eventId": "206738001",
+      "sport": "soccer",
+      "home": "Ethiopia Nigd Bank",
+      "away": "Wolaita Dicha",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 3.6,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206738001:AWAY": {
+      "eventId": "206738001",
+      "sport": "soccer",
+      "home": "Ethiopia Nigd Bank",
+      "away": "Wolaita Dicha",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.15,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206643818:HOME": {
+      "eventId": "206643818",
+      "sport": "soccer",
+      "home": "Jerash",
+      "away": "Al Sharq",
+      "startTime": "2026-12-26T12:40:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.45,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206643818:AWAY": {
+      "eventId": "206643818",
+      "sport": "soccer",
+      "home": "Jerash",
+      "away": "Al Sharq",
+      "startTime": "2026-12-26T12:40:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.5,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206839439:HOME": {
+      "eventId": "206839439",
+      "sport": "basketball",
+      "home": "BKN Nets (LION)",
+      "away": "CHI Bulls (ALUCARD)",
+      "startTime": "2026-12-26T09:47:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.15,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206839439:AWAY": {
+      "eventId": "206839439",
+      "sport": "basketball",
+      "home": "BKN Nets (LION)",
+      "away": "CHI Bulls (ALUCARD)",
+      "startTime": "2026-12-26T09:47:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.6061,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206631003:HOME": {
+      "eventId": "206631003",
+      "sport": "basketball",
+      "home": "Orbi",
+      "away": "TSU",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.2857,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206631003:AWAY": {
+      "eventId": "206631003",
+      "sport": "basketball",
+      "home": "Orbi",
+      "away": "TSU",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.35,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206630639:HOME": {
+      "eventId": "206630639",
+      "sport": "basketball",
+      "home": "Hong Kong Golden Bulls",
+      "away": "Jiangsu Yannan Suke",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.5556,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206630639:AWAY": {
+      "eventId": "206630639",
+      "sport": "basketball",
+      "home": "Hong Kong Golden Bulls",
+      "away": "Jiangsu Yannan Suke",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.3,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206685114:HOME": {
+      "eventId": "206685114",
+      "sport": "basketball",
+      "home": "Sunrise Youngsters",
+      "away": "Johor Southern Tigers BC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 4.4,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206685114:AWAY": {
+      "eventId": "206685114",
+      "sport": "basketball",
+      "home": "Sunrise Youngsters",
+      "away": "Johor Southern Tigers BC",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.1818,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206630931:HOME": {
+      "eventId": "206630931",
+      "sport": "basketball",
+      "home": "iLab Basketbol",
+      "away": "Kecioren Belediyesi Baglum",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.7407,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206630931:AWAY": {
+      "eventId": "206630931",
+      "sport": "basketball",
+      "home": "iLab Basketbol",
+      "away": "Kecioren Belediyesi Baglum",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.9524,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206561247:HOME": {
+      "eventId": "206561247",
+      "sport": "basketball",
+      "home": "Galatasaray",
+      "away": "Turk Telekom",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.4762,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206561247:AWAY": {
+      "eventId": "206561247",
+      "sport": "basketball",
+      "home": "Galatasaray",
+      "away": "Turk Telekom",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.55,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206823780:HOME": {
+      "eventId": "206823780",
+      "sport": "volleyball",
+      "home": "Tre Bac Ninh (W)",
+      "away": "Tre Binh Chung Thong Tin-Bd 19 (W)",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.1111,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206823780:AWAY": {
+      "eventId": "206823780",
+      "sport": "volleyball",
+      "home": "Tre Bac Ninh (W)",
+      "away": "Tre Binh Chung Thong Tin-Bd 19 (W)",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 6.0,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206784907:HOME": {
+      "eventId": "206784907",
+      "sport": "volleyball",
+      "home": "Al Habbaniyah",
+      "away": "Al Numaniyah",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.75,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206784907:AWAY": {
+      "eventId": "206784907",
+      "sport": "volleyball",
+      "home": "Al Habbaniyah",
+      "away": "Al Numaniyah",
+      "startTime": "2026-12-26T12:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.4,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206575317:HOME": {
+      "eventId": "206575317",
+      "sport": "volleyball",
+      "home": "Kaisar Kyzylorda",
+      "away": "Ulytau",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.4,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206575317:AWAY": {
+      "eventId": "206575317",
+      "sport": "volleyball",
+      "home": "Kaisar Kyzylorda",
+      "away": "Ulytau",
+      "startTime": "2026-12-26T12:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.75,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206253210:HOME": {
+      "eventId": "206253210",
+      "sport": "handball",
+      "home": "IK Savehof",
+      "away": "Alingsas HK",
+      "startTime": "2026-12-26T12:15:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.35,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
+      "price_source": "selection.odds"
+    },
+    "206253210:AWAY": {
+      "eventId": "206253210",
+      "sport": "handball",
+      "home": "IK Savehof",
+      "away": "Alingsas HK",
+      "startTime": "2026-12-26T12:15:00+00:00",
+      "selection": "AWAY",
+      "baseline": 4.0,
+      "recorded_at": "2026-12-26T09:43:56.299264+00:00",
       "price_source": "selection.odds"
     }
   }
