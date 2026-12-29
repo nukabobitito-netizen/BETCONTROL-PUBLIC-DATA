@@ -1,120 +1,6 @@
 {
-  "created_at": "2026-12-29T02:43:31.518437+00:00",
+  "created_at": "2026-12-29T03:43:39.028305+00:00",
   "events": {
-    "204740362": {
-      "eventId": "204740362",
-      "sport": "soccer",
-      "home": "FC Porto",
-      "away": "Nacional",
-      "startTime": "2026-12-28T20:45:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.0909,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 21.0,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206953188": {
-      "eventId": "206953188",
-      "sport": "tennis",
-      "home": "James Quattro",
-      "away": "Saahil Gupte",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.0625,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 8.0,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206953192": {
-      "eventId": "206953192",
-      "sport": "tennis",
-      "home": "Ritesh Patil",
-      "away": "Aarjun Pandit",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.6154,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.2,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206953410": {
-      "eventId": "206953410",
-      "sport": "tennis",
-      "home": "Elizaveta Morozova",
-      "away": "Polina Koneva",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 3.0,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.3636,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206953411": {
-      "eventId": "206953411",
-      "sport": "tennis",
-      "home": "Marina Fuduric",
-      "away": "Erkezhan Arystanbekova",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 4.5,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.1667,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206649190": {
-      "eventId": "206649190",
-      "sport": "darts",
-      "home": "Luke Humphries",
-      "away": "Ritchie Edhouse",
-      "startTime": "2026-12-28T20:45:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.0625,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 10.0,
-          "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
     "206904173": {
       "eventId": "206904173",
       "sport": "soccer",
@@ -931,141 +817,66 @@
           "price_source": "selection.odds"
         }
       }
+    },
+    "206922798": {
+      "eventId": "206922798",
+      "sport": "soccer",
+      "home": "Northern United FC",
+      "away": "Friends United",
+      "startTime": "2026-12-29T06:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.5,
+          "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.5,
+          "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206922809": {
+      "eventId": "206922809",
+      "sport": "soccer",
+      "home": "Mumbai Port Trust",
+      "away": "Mumbai Soccer Prodigies",
+      "startTime": "2026-12-29T06:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.2,
+          "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.5,
+          "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206665961": {
+      "eventId": "206665961",
+      "sport": "basketball",
+      "home": "Sydney Flames (W)",
+      "away": "Tasmania Jewels (W)",
+      "startTime": "2026-12-29T06:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.42,
+          "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.75,
+          "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+          "price_source": "selection.odds"
+        }
+      }
     }
   },
   "selections": {
-    "204740362:HOME": {
-      "eventId": "204740362",
-      "sport": "soccer",
-      "home": "FC Porto",
-      "away": "Nacional",
-      "startTime": "2026-12-28T20:45:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.0909,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "204740362:AWAY": {
-      "eventId": "204740362",
-      "sport": "soccer",
-      "home": "FC Porto",
-      "away": "Nacional",
-      "startTime": "2026-12-28T20:45:00+00:00",
-      "selection": "AWAY",
-      "baseline": 21.0,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "206953188:HOME": {
-      "eventId": "206953188",
-      "sport": "tennis",
-      "home": "James Quattro",
-      "away": "Saahil Gupte",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.0625,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "206953188:AWAY": {
-      "eventId": "206953188",
-      "sport": "tennis",
-      "home": "James Quattro",
-      "away": "Saahil Gupte",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 8.0,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "206953192:HOME": {
-      "eventId": "206953192",
-      "sport": "tennis",
-      "home": "Ritesh Patil",
-      "away": "Aarjun Pandit",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.6154,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "206953192:AWAY": {
-      "eventId": "206953192",
-      "sport": "tennis",
-      "home": "Ritesh Patil",
-      "away": "Aarjun Pandit",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.2,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "206953410:HOME": {
-      "eventId": "206953410",
-      "sport": "tennis",
-      "home": "Elizaveta Morozova",
-      "away": "Polina Koneva",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 3.0,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "206953410:AWAY": {
-      "eventId": "206953410",
-      "sport": "tennis",
-      "home": "Elizaveta Morozova",
-      "away": "Polina Koneva",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.3636,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "206953411:HOME": {
-      "eventId": "206953411",
-      "sport": "tennis",
-      "home": "Marina Fuduric",
-      "away": "Erkezhan Arystanbekova",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 4.5,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "206953411:AWAY": {
-      "eventId": "206953411",
-      "sport": "tennis",
-      "home": "Marina Fuduric",
-      "away": "Erkezhan Arystanbekova",
-      "startTime": "2026-12-28T21:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.1667,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "206649190:HOME": {
-      "eventId": "206649190",
-      "sport": "darts",
-      "home": "Luke Humphries",
-      "away": "Ritchie Edhouse",
-      "startTime": "2026-12-28T20:45:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.0625,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
-    "206649190:AWAY": {
-      "eventId": "206649190",
-      "sport": "darts",
-      "home": "Luke Humphries",
-      "away": "Ritchie Edhouse",
-      "startTime": "2026-12-28T20:45:00+00:00",
-      "selection": "AWAY",
-      "baseline": 10.0,
-      "recorded_at": "2026-12-28T18:43:35.947558+00:00",
-      "price_source": "selection.odds"
-    },
     "206904173:HOME": {
       "eventId": "206904173",
       "sport": "soccer",
@@ -2010,6 +1821,72 @@
       "selection": "AWAY",
       "baseline": 2.5,
       "recorded_at": "2026-12-29T02:43:31.518437+00:00",
+      "price_source": "selection.odds"
+    },
+    "206922798:HOME": {
+      "eventId": "206922798",
+      "sport": "soccer",
+      "home": "Northern United FC",
+      "away": "Friends United",
+      "startTime": "2026-12-29T06:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.5,
+      "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+      "price_source": "selection.odds"
+    },
+    "206922798:AWAY": {
+      "eventId": "206922798",
+      "sport": "soccer",
+      "home": "Northern United FC",
+      "away": "Friends United",
+      "startTime": "2026-12-29T06:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.5,
+      "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+      "price_source": "selection.odds"
+    },
+    "206922809:HOME": {
+      "eventId": "206922809",
+      "sport": "soccer",
+      "home": "Mumbai Port Trust",
+      "away": "Mumbai Soccer Prodigies",
+      "startTime": "2026-12-29T06:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.2,
+      "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+      "price_source": "selection.odds"
+    },
+    "206922809:AWAY": {
+      "eventId": "206922809",
+      "sport": "soccer",
+      "home": "Mumbai Port Trust",
+      "away": "Mumbai Soccer Prodigies",
+      "startTime": "2026-12-29T06:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.5,
+      "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+      "price_source": "selection.odds"
+    },
+    "206665961:HOME": {
+      "eventId": "206665961",
+      "sport": "basketball",
+      "home": "Sydney Flames (W)",
+      "away": "Tasmania Jewels (W)",
+      "startTime": "2026-12-29T06:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.42,
+      "recorded_at": "2026-12-29T03:43:39.028305+00:00",
+      "price_source": "selection.odds"
+    },
+    "206665961:AWAY": {
+      "eventId": "206665961",
+      "sport": "basketball",
+      "home": "Sydney Flames (W)",
+      "away": "Tasmania Jewels (W)",
+      "startTime": "2026-12-29T06:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.75,
+      "recorded_at": "2026-12-29T03:43:39.028305+00:00",
       "price_source": "selection.odds"
     }
   }
