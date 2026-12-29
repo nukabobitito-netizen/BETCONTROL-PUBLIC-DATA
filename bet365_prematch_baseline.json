@@ -1,177 +1,6 @@
 {
-  "created_at": "2026-12-29T06:43:50.962580+00:00",
+  "created_at": "2026-12-29T07:43:49.246087+00:00",
   "events": {
-    "206922773": {
-      "eventId": "206922773",
-      "sport": "soccer",
-      "home": "Arnett Gardens",
-      "away": "Cavalier",
-      "startTime": "2026-12-29T01:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.8,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 3.8,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206940589": {
-      "eventId": "206940589",
-      "sport": "basketball",
-      "home": "Washington State",
-      "away": "LSU",
-      "startTime": "2026-12-29T01:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 15.0,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.0222,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206940461": {
-      "eventId": "206940461",
-      "sport": "basketball",
-      "home": "West Florida",
-      "away": "Tarleton State",
-      "startTime": "2026-12-29T01:00:01+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 4.0,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.23,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206823649": {
-      "eventId": "206823649",
-      "sport": "basketball",
-      "home": "Platense",
-      "away": "Boca Juniors",
-      "startTime": "2026-12-29T01:05:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.8333,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.8333,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206884304": {
-      "eventId": "206884304",
-      "sport": "basketball",
-      "home": "CLE Cavaliers",
-      "away": "BOS Celtics",
-      "startTime": "2026-12-29T01:10:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 4.1,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.2564,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206967787": {
-      "eventId": "206967787",
-      "sport": "tennis",
-      "home": "Aaron Funk",
-      "away": "Sam Ryan Ziegann",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.6667,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.1,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206967786": {
-      "eventId": "206967786",
-      "sport": "tennis",
-      "home": "Oleg Prihodko",
-      "away": "Pawit Sornlaksup",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.5714,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.25,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206967783": {
-      "eventId": "206967783",
-      "sport": "tennis",
-      "home": "Calvin Mueller",
-      "away": "Hao Sheng Koay",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.2,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 4.3333,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "206967784": {
-      "eventId": "206967784",
-      "sport": "tennis",
-      "home": "Tin Chen",
-      "away": "Sasikumar Mukund",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 4.3333,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.2,
-          "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
     "206884308": {
       "eventId": "206884308",
       "sport": "basketball",
@@ -1197,207 +1026,322 @@
           "price_source": "selection.odds"
         }
       }
+    },
+    "206674322": {
+      "eventId": "206674322",
+      "sport": "basketball",
+      "home": "Anyang Red Boosters",
+      "away": "Changwon Sakers",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.7407,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.9524,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206971516": {
+      "eventId": "206971516",
+      "sport": "tennis",
+      "home": "Ozeki/Uchijima",
+      "away": "Jadhav/Narayan Sonkusare",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.1667,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 4.5,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206981757": {
+      "eventId": "206981757",
+      "sport": "tennis",
+      "home": "Hazem Naw",
+      "away": "Farzan Amiri",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "AWAY": {
+          "baseline": 26.0,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206987754": {
+      "eventId": "206987754",
+      "sport": "tennis",
+      "home": "Amine Fahim",
+      "away": "Marko Maric",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 5.5,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.125,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206987763": {
+      "eventId": "206987763",
+      "sport": "tennis",
+      "home": "Bruno Pujol Navarro",
+      "away": "Jordi Mas De Ugarte",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.25,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.75,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206988099": {
+      "eventId": "206988099",
+      "sport": "tennis",
+      "home": "Gabriele Pennaforti",
+      "away": "Piet Luis Pinter",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.0625,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 8.0,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206987762": {
+      "eventId": "206987762",
+      "sport": "tennis",
+      "home": "Youssef Kadiri Hassani",
+      "away": "Javier Munoz Fuster",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.1429,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 5.0,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206982403": {
+      "eventId": "206982403",
+      "sport": "tennis",
+      "home": "Ada Kumru",
+      "away": "Anna Brunet-Brady",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.04,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 9.0,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206985568": {
+      "eventId": "206985568",
+      "sport": "tennis",
+      "home": "Ksenia Laskutova",
+      "away": "Yoana Moneva",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "AWAY": {
+          "baseline": 17.0,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206985572": {
+      "eventId": "206985572",
+      "sport": "tennis",
+      "home": "Polina Orlova",
+      "away": "Nehir Dogan",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.6154,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.2,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206988579": {
+      "eventId": "206988579",
+      "sport": "tennis",
+      "home": "Jiyun Oh",
+      "away": "Mina Markovic",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.25,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.75,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206985673": {
+      "eventId": "206985673",
+      "sport": "tennis",
+      "home": "Andre Meinertz",
+      "away": "Facundo Grasso",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 5.0,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.1429,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206985667": {
+      "eventId": "206985667",
+      "sport": "tennis",
+      "home": "Ivan Dorokhov",
+      "away": "Omar Knani",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.5333,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.375,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206985671": {
+      "eventId": "206985671",
+      "sport": "tennis",
+      "home": "Makar Elesin",
+      "away": "Sam Olszakowski",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.375,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.5333,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206635844": {
+      "eventId": "206635844",
+      "sport": "volleyball",
+      "home": "KB Stars",
+      "away": "Korean Air Jumbos",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 3.5,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.2857,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206794412": {
+      "eventId": "206794412",
+      "sport": "volleyball",
+      "home": "Rawah Sports Club",
+      "away": "Nineveh",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 3.25,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.3333,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206635679": {
+      "eventId": "206635679",
+      "sport": "volleyball",
+      "home": "GS Caltex Seoul (W)",
+      "away": "Heungkuk Pink Spiders (W)",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.3,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.4,
+          "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+          "price_source": "selection.odds"
+        }
+      }
     }
   },
   "selections": {
-    "206922773:HOME": {
-      "eventId": "206922773",
-      "sport": "soccer",
-      "home": "Arnett Gardens",
-      "away": "Cavalier",
-      "startTime": "2026-12-29T01:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.8,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206922773:AWAY": {
-      "eventId": "206922773",
-      "sport": "soccer",
-      "home": "Arnett Gardens",
-      "away": "Cavalier",
-      "startTime": "2026-12-29T01:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 3.8,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206940589:HOME": {
-      "eventId": "206940589",
-      "sport": "basketball",
-      "home": "Washington State",
-      "away": "LSU",
-      "startTime": "2026-12-29T01:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 15.0,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206940589:AWAY": {
-      "eventId": "206940589",
-      "sport": "basketball",
-      "home": "Washington State",
-      "away": "LSU",
-      "startTime": "2026-12-29T01:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.0222,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206940461:HOME": {
-      "eventId": "206940461",
-      "sport": "basketball",
-      "home": "West Florida",
-      "away": "Tarleton State",
-      "startTime": "2026-12-29T01:00:01+00:00",
-      "selection": "HOME",
-      "baseline": 4.0,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206940461:AWAY": {
-      "eventId": "206940461",
-      "sport": "basketball",
-      "home": "West Florida",
-      "away": "Tarleton State",
-      "startTime": "2026-12-29T01:00:01+00:00",
-      "selection": "AWAY",
-      "baseline": 1.23,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206823649:HOME": {
-      "eventId": "206823649",
-      "sport": "basketball",
-      "home": "Platense",
-      "away": "Boca Juniors",
-      "startTime": "2026-12-29T01:05:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.8333,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206823649:AWAY": {
-      "eventId": "206823649",
-      "sport": "basketball",
-      "home": "Platense",
-      "away": "Boca Juniors",
-      "startTime": "2026-12-29T01:05:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.8333,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206884304:HOME": {
-      "eventId": "206884304",
-      "sport": "basketball",
-      "home": "CLE Cavaliers",
-      "away": "BOS Celtics",
-      "startTime": "2026-12-29T01:10:00+00:00",
-      "selection": "HOME",
-      "baseline": 4.1,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206884304:AWAY": {
-      "eventId": "206884304",
-      "sport": "basketball",
-      "home": "CLE Cavaliers",
-      "away": "BOS Celtics",
-      "startTime": "2026-12-29T01:10:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.2564,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206967787:HOME": {
-      "eventId": "206967787",
-      "sport": "tennis",
-      "home": "Aaron Funk",
-      "away": "Sam Ryan Ziegann",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.6667,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206967787:AWAY": {
-      "eventId": "206967787",
-      "sport": "tennis",
-      "home": "Aaron Funk",
-      "away": "Sam Ryan Ziegann",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.1,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206967786:HOME": {
-      "eventId": "206967786",
-      "sport": "tennis",
-      "home": "Oleg Prihodko",
-      "away": "Pawit Sornlaksup",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.5714,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206967786:AWAY": {
-      "eventId": "206967786",
-      "sport": "tennis",
-      "home": "Oleg Prihodko",
-      "away": "Pawit Sornlaksup",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.25,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206967783:HOME": {
-      "eventId": "206967783",
-      "sport": "tennis",
-      "home": "Calvin Mueller",
-      "away": "Hao Sheng Koay",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.2,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206967783:AWAY": {
-      "eventId": "206967783",
-      "sport": "tennis",
-      "home": "Calvin Mueller",
-      "away": "Hao Sheng Koay",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 4.3333,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206967784:HOME": {
-      "eventId": "206967784",
-      "sport": "tennis",
-      "home": "Tin Chen",
-      "away": "Sasikumar Mukund",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 4.3333,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
-    "206967784:AWAY": {
-      "eventId": "206967784",
-      "sport": "tennis",
-      "home": "Tin Chen",
-      "away": "Sasikumar Mukund",
-      "startTime": "2026-12-29T01:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.2,
-      "recorded_at": "2026-12-28T22:43:28.567725+00:00",
-      "price_source": "selection.odds"
-    },
     "206884308:HOME": {
       "eventId": "206884308",
       "sport": "basketball",
@@ -2584,6 +2528,358 @@
       "selection": "AWAY",
       "baseline": 1.3333,
       "recorded_at": "2026-12-29T06:43:50.962580+00:00",
+      "price_source": "selection.odds"
+    },
+    "206674322:HOME": {
+      "eventId": "206674322",
+      "sport": "basketball",
+      "home": "Anyang Red Boosters",
+      "away": "Changwon Sakers",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.7407,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206674322:AWAY": {
+      "eventId": "206674322",
+      "sport": "basketball",
+      "home": "Anyang Red Boosters",
+      "away": "Changwon Sakers",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.9524,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206971516:HOME": {
+      "eventId": "206971516",
+      "sport": "tennis",
+      "home": "Ozeki/Uchijima",
+      "away": "Jadhav/Narayan Sonkusare",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.1667,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206971516:AWAY": {
+      "eventId": "206971516",
+      "sport": "tennis",
+      "home": "Ozeki/Uchijima",
+      "away": "Jadhav/Narayan Sonkusare",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 4.5,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206981757:AWAY": {
+      "eventId": "206981757",
+      "sport": "tennis",
+      "home": "Hazem Naw",
+      "away": "Farzan Amiri",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 26.0,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206987754:HOME": {
+      "eventId": "206987754",
+      "sport": "tennis",
+      "home": "Amine Fahim",
+      "away": "Marko Maric",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 5.5,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206987754:AWAY": {
+      "eventId": "206987754",
+      "sport": "tennis",
+      "home": "Amine Fahim",
+      "away": "Marko Maric",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.125,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206987763:HOME": {
+      "eventId": "206987763",
+      "sport": "tennis",
+      "home": "Bruno Pujol Navarro",
+      "away": "Jordi Mas De Ugarte",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.25,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206987763:AWAY": {
+      "eventId": "206987763",
+      "sport": "tennis",
+      "home": "Bruno Pujol Navarro",
+      "away": "Jordi Mas De Ugarte",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.75,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206988099:HOME": {
+      "eventId": "206988099",
+      "sport": "tennis",
+      "home": "Gabriele Pennaforti",
+      "away": "Piet Luis Pinter",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.0625,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206988099:AWAY": {
+      "eventId": "206988099",
+      "sport": "tennis",
+      "home": "Gabriele Pennaforti",
+      "away": "Piet Luis Pinter",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 8.0,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206987762:HOME": {
+      "eventId": "206987762",
+      "sport": "tennis",
+      "home": "Youssef Kadiri Hassani",
+      "away": "Javier Munoz Fuster",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.1429,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206987762:AWAY": {
+      "eventId": "206987762",
+      "sport": "tennis",
+      "home": "Youssef Kadiri Hassani",
+      "away": "Javier Munoz Fuster",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 5.0,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206982403:HOME": {
+      "eventId": "206982403",
+      "sport": "tennis",
+      "home": "Ada Kumru",
+      "away": "Anna Brunet-Brady",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.04,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206982403:AWAY": {
+      "eventId": "206982403",
+      "sport": "tennis",
+      "home": "Ada Kumru",
+      "away": "Anna Brunet-Brady",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 9.0,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206985568:AWAY": {
+      "eventId": "206985568",
+      "sport": "tennis",
+      "home": "Ksenia Laskutova",
+      "away": "Yoana Moneva",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 17.0,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206985572:HOME": {
+      "eventId": "206985572",
+      "sport": "tennis",
+      "home": "Polina Orlova",
+      "away": "Nehir Dogan",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.6154,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206985572:AWAY": {
+      "eventId": "206985572",
+      "sport": "tennis",
+      "home": "Polina Orlova",
+      "away": "Nehir Dogan",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.2,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206988579:HOME": {
+      "eventId": "206988579",
+      "sport": "tennis",
+      "home": "Jiyun Oh",
+      "away": "Mina Markovic",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.25,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206988579:AWAY": {
+      "eventId": "206988579",
+      "sport": "tennis",
+      "home": "Jiyun Oh",
+      "away": "Mina Markovic",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.75,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206985673:HOME": {
+      "eventId": "206985673",
+      "sport": "tennis",
+      "home": "Andre Meinertz",
+      "away": "Facundo Grasso",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 5.0,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206985673:AWAY": {
+      "eventId": "206985673",
+      "sport": "tennis",
+      "home": "Andre Meinertz",
+      "away": "Facundo Grasso",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.1429,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206985667:HOME": {
+      "eventId": "206985667",
+      "sport": "tennis",
+      "home": "Ivan Dorokhov",
+      "away": "Omar Knani",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.5333,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206985667:AWAY": {
+      "eventId": "206985667",
+      "sport": "tennis",
+      "home": "Ivan Dorokhov",
+      "away": "Omar Knani",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.375,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206985671:HOME": {
+      "eventId": "206985671",
+      "sport": "tennis",
+      "home": "Makar Elesin",
+      "away": "Sam Olszakowski",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.375,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206985671:AWAY": {
+      "eventId": "206985671",
+      "sport": "tennis",
+      "home": "Makar Elesin",
+      "away": "Sam Olszakowski",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.5333,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206635844:HOME": {
+      "eventId": "206635844",
+      "sport": "volleyball",
+      "home": "KB Stars",
+      "away": "Korean Air Jumbos",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 3.5,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206635844:AWAY": {
+      "eventId": "206635844",
+      "sport": "volleyball",
+      "home": "KB Stars",
+      "away": "Korean Air Jumbos",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.2857,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206794412:HOME": {
+      "eventId": "206794412",
+      "sport": "volleyball",
+      "home": "Rawah Sports Club",
+      "away": "Nineveh",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 3.25,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206794412:AWAY": {
+      "eventId": "206794412",
+      "sport": "volleyball",
+      "home": "Rawah Sports Club",
+      "away": "Nineveh",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.3333,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206635679:HOME": {
+      "eventId": "206635679",
+      "sport": "volleyball",
+      "home": "GS Caltex Seoul (W)",
+      "away": "Heungkuk Pink Spiders (W)",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.3,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
+      "price_source": "selection.odds"
+    },
+    "206635679:AWAY": {
+      "eventId": "206635679",
+      "sport": "volleyball",
+      "home": "GS Caltex Seoul (W)",
+      "away": "Heungkuk Pink Spiders (W)",
+      "startTime": "2026-12-29T10:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.4,
+      "recorded_at": "2026-12-29T07:43:49.246087+00:00",
       "price_source": "selection.odds"
     }
   }
