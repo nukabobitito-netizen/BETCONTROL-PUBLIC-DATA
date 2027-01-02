@@ -1,82 +1,6 @@
 {
-  "created_at": "2027-01-01T23:44:09.805915+00:00",
+  "created_at": "2027-01-02T00:44:06.550808+00:00",
   "events": {
-    "207157669": {
-      "eventId": "207157669",
-      "sport": "tennis",
-      "home": "Callum Markowitz",
-      "away": "Mikkel Zinder",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.25,
-          "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 3.75,
-          "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207157668": {
-      "eventId": "207157668",
-      "sport": "tennis",
-      "home": "Kase Schinnerer",
-      "away": "Shaurya Bharadwaj",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.5,
-          "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.5,
-          "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207157671": {
-      "eventId": "207157671",
-      "sport": "tennis",
-      "home": "Zechariah Hamrouni",
-      "away": "Sean Hill",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 7.0,
-          "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.0833,
-          "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207161418": {
-      "eventId": "207161418",
-      "sport": "tennis",
-      "home": "Aarjun Pandit",
-      "away": "Theo Hegarty",
-      "startTime": "2027-01-01T18:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.8333,
-          "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.8333,
-          "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
     "206951806": {
       "eventId": "206951806",
       "sport": "soccer",
@@ -91,82 +15,6 @@
         },
         "AWAY": {
           "baseline": 3.4,
-          "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207134058": {
-      "eventId": "207134058",
-      "sport": "basketball",
-      "home": "MIN Timberwolves (Bazuka)",
-      "away": "ATL Hawks (Dzojo)",
-      "startTime": "2027-01-01T17:55:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.7,
-          "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.3846,
-          "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207134055": {
-      "eventId": "207134055",
-      "sport": "basketball",
-      "home": "MIA Heat (veljouni)",
-      "away": "PHI 76ers (Pakapaka)",
-      "startTime": "2027-01-01T17:55:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.3571,
-          "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.9,
-          "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207146869": {
-      "eventId": "207146869",
-      "sport": "basketball",
-      "home": "Oregon State (W)",
-      "away": "Princeton (W)",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 3.6,
-          "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.2857,
-          "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207146872": {
-      "eventId": "207146872",
-      "sport": "basketball",
-      "home": "Siena Women",
-      "away": "Iona (W)",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 5.25,
-          "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 1.1429,
           "recorded_at": "2027-01-01T16:45:16.631934+00:00",
           "price_source": "selection.odds"
         }
@@ -381,234 +229,6 @@
         }
       }
     },
-    "207143858": {
-      "eventId": "207143858",
-      "sport": "soccer",
-      "home": "Feyenoord (Potter)",
-      "away": "Galatasaray (Viper)",
-      "startTime": "2027-01-01T17:45:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.3,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.9,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207143984": {
-      "eventId": "207143984",
-      "sport": "soccer",
-      "home": "Bayern (Kratos)",
-      "away": "Arsenal (Jack)",
-      "startTime": "2027-01-01T17:45:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.625,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.3,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207180215": {
-      "eventId": "207180215",
-      "sport": "soccer",
-      "home": "Bayern (Mani)",
-      "away": "Liverpool (Lukapaja)",
-      "startTime": "2027-01-01T17:47:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.1,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.45,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207180197": {
-      "eventId": "207180197",
-      "sport": "soccer",
-      "home": "PSG (DEKSON)",
-      "away": "Real Madrid (Sena)",
-      "startTime": "2027-01-01T17:47:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.4,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.15,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207143298": {
-      "eventId": "207143298",
-      "sport": "soccer",
-      "home": "Roma (SPARTAN)",
-      "away": "Galatasaray (INSTINCT)",
-      "startTime": "2027-01-01T17:53:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.8,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.4,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207180234": {
-      "eventId": "207180234",
-      "sport": "soccer",
-      "home": "A.Madrid (Firminho)",
-      "away": "PSG (DEKSON)",
-      "startTime": "2027-01-01T17:59:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.7273,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.8,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207180225": {
-      "eventId": "207180225",
-      "sport": "soccer",
-      "home": "Real Madrid (Sena)",
-      "away": "Bayern (Mani)",
-      "startTime": "2027-01-01T17:59:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.2,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.3,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207143316": {
-      "eventId": "207143316",
-      "sport": "soccer",
-      "home": "Bayern (MJ)",
-      "away": "Barcelona (ASSAULT)",
-      "startTime": "2027-01-01T18:01:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.25,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.875,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207143319": {
-      "eventId": "207143319",
-      "sport": "soccer",
-      "home": "Juventus (DEZZY)",
-      "away": "Dortmund (GUARDIAN)",
-      "startTime": "2027-01-01T18:08:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.7,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.4,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207180238": {
-      "eventId": "207180238",
-      "sport": "soccer",
-      "home": "Bayern (Mani)",
-      "away": "A.Madrid (Firminho)",
-      "startTime": "2027-01-01T18:11:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.6,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.05,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207180240": {
-      "eventId": "207180240",
-      "sport": "soccer",
-      "home": "Liverpool (Lukapaja)",
-      "away": "Real Madrid (Sena)",
-      "startTime": "2027-01-01T18:11:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.875,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.05,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207143321": {
-      "eventId": "207143321",
-      "sport": "soccer",
-      "home": "Real Madrid (JAEGER)",
-      "away": "A.Madrid (MATRIX)",
-      "startTime": "2027-01-01T18:16:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 2.2,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.625,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
     "206464078": {
       "eventId": "206464078",
       "sport": "soccer",
@@ -623,25 +243,6 @@
         },
         "AWAY": {
           "baseline": 4.5,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        }
-      }
-    },
-    "207134061": {
-      "eventId": "207134061",
-      "sport": "basketball",
-      "home": "PHI 76ers (Pakapaka)",
-      "away": "MIN Timberwolves (Bazuka)",
-      "startTime": "2027-01-01T18:30:00+00:00",
-      "prematch": {
-        "HOME": {
-          "baseline": 1.5,
-          "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-          "price_source": "selection.odds"
-        },
-        "AWAY": {
-          "baseline": 2.4,
           "recorded_at": "2027-01-01T17:44:28.429965+00:00",
           "price_source": "selection.odds"
         }
@@ -2565,97 +2166,123 @@
           "price_source": "selection.odds"
         }
       }
+    },
+    "207172225": {
+      "eventId": "207172225",
+      "sport": "tennis",
+      "home": "Maria Timofeeva",
+      "away": "Jil Teichmann",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.5714,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.25,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "207172229": {
+      "eventId": "207172229",
+      "sport": "tennis",
+      "home": "Shuai Zhang",
+      "away": "Elizara Yaneva",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.5,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 2.5,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "207174985": {
+      "eventId": "207174985",
+      "sport": "tennis",
+      "home": "Dane Sweeny",
+      "away": "Lloyd Harris",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.5,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.5,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "207174991": {
+      "eventId": "207174991",
+      "sport": "tennis",
+      "home": "Aidan Mayo",
+      "away": "Benjamin Bonzi",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.75,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.4,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206521553": {
+      "eventId": "206521553",
+      "sport": "tennis",
+      "home": "Flavio Cobolli",
+      "away": "Holger Rune",
+      "startTime": "2027-01-02T03:30:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 2.2,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 1.6667,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        }
+      }
+    },
+    "206636121": {
+      "eventId": "206636121",
+      "sport": "volleyball",
+      "home": "Osaka Marvelous (W)",
+      "away": "Himeji Victorina (W)",
+      "startTime": "2027-01-02T03:05:00+00:00",
+      "prematch": {
+        "HOME": {
+          "baseline": 1.3636,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        },
+        "AWAY": {
+          "baseline": 3.0,
+          "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+          "price_source": "selection.odds"
+        }
+      }
     }
   },
   "selections": {
-    "207157669:HOME": {
-      "eventId": "207157669",
-      "sport": "tennis",
-      "home": "Callum Markowitz",
-      "away": "Mikkel Zinder",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.25,
-      "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-      "price_source": "selection.odds"
-    },
-    "207157669:AWAY": {
-      "eventId": "207157669",
-      "sport": "tennis",
-      "home": "Callum Markowitz",
-      "away": "Mikkel Zinder",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 3.75,
-      "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-      "price_source": "selection.odds"
-    },
-    "207157668:HOME": {
-      "eventId": "207157668",
-      "sport": "tennis",
-      "home": "Kase Schinnerer",
-      "away": "Shaurya Bharadwaj",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.5,
-      "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-      "price_source": "selection.odds"
-    },
-    "207157668:AWAY": {
-      "eventId": "207157668",
-      "sport": "tennis",
-      "home": "Kase Schinnerer",
-      "away": "Shaurya Bharadwaj",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.5,
-      "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-      "price_source": "selection.odds"
-    },
-    "207157671:HOME": {
-      "eventId": "207157671",
-      "sport": "tennis",
-      "home": "Zechariah Hamrouni",
-      "away": "Sean Hill",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 7.0,
-      "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-      "price_source": "selection.odds"
-    },
-    "207157671:AWAY": {
-      "eventId": "207157671",
-      "sport": "tennis",
-      "home": "Zechariah Hamrouni",
-      "away": "Sean Hill",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.0833,
-      "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-      "price_source": "selection.odds"
-    },
-    "207161418:HOME": {
-      "eventId": "207161418",
-      "sport": "tennis",
-      "home": "Aarjun Pandit",
-      "away": "Theo Hegarty",
-      "startTime": "2027-01-01T18:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.8333,
-      "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-      "price_source": "selection.odds"
-    },
-    "207161418:AWAY": {
-      "eventId": "207161418",
-      "sport": "tennis",
-      "home": "Aarjun Pandit",
-      "away": "Theo Hegarty",
-      "startTime": "2027-01-01T18:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.8333,
-      "recorded_at": "2027-01-01T15:44:57.419175+00:00",
-      "price_source": "selection.odds"
-    },
     "206951806:HOME": {
       "eventId": "206951806",
       "sport": "soccer",
@@ -2675,94 +2302,6 @@
       "startTime": "2027-01-01T19:45:00+00:00",
       "selection": "AWAY",
       "baseline": 3.4,
-      "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-      "price_source": "selection.odds"
-    },
-    "207134058:HOME": {
-      "eventId": "207134058",
-      "sport": "basketball",
-      "home": "MIN Timberwolves (Bazuka)",
-      "away": "ATL Hawks (Dzojo)",
-      "startTime": "2027-01-01T17:55:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.7,
-      "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-      "price_source": "selection.odds"
-    },
-    "207134058:AWAY": {
-      "eventId": "207134058",
-      "sport": "basketball",
-      "home": "MIN Timberwolves (Bazuka)",
-      "away": "ATL Hawks (Dzojo)",
-      "startTime": "2027-01-01T17:55:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.3846,
-      "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-      "price_source": "selection.odds"
-    },
-    "207134055:HOME": {
-      "eventId": "207134055",
-      "sport": "basketball",
-      "home": "MIA Heat (veljouni)",
-      "away": "PHI 76ers (Pakapaka)",
-      "startTime": "2027-01-01T17:55:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.3571,
-      "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-      "price_source": "selection.odds"
-    },
-    "207134055:AWAY": {
-      "eventId": "207134055",
-      "sport": "basketball",
-      "home": "MIA Heat (veljouni)",
-      "away": "PHI 76ers (Pakapaka)",
-      "startTime": "2027-01-01T17:55:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.9,
-      "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-      "price_source": "selection.odds"
-    },
-    "207146869:HOME": {
-      "eventId": "207146869",
-      "sport": "basketball",
-      "home": "Oregon State (W)",
-      "away": "Princeton (W)",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 3.6,
-      "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-      "price_source": "selection.odds"
-    },
-    "207146869:AWAY": {
-      "eventId": "207146869",
-      "sport": "basketball",
-      "home": "Oregon State (W)",
-      "away": "Princeton (W)",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.2857,
-      "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-      "price_source": "selection.odds"
-    },
-    "207146872:HOME": {
-      "eventId": "207146872",
-      "sport": "basketball",
-      "home": "Siena Women",
-      "away": "Iona (W)",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "selection": "HOME",
-      "baseline": 5.25,
-      "recorded_at": "2027-01-01T16:45:16.631934+00:00",
-      "price_source": "selection.odds"
-    },
-    "207146872:AWAY": {
-      "eventId": "207146872",
-      "sport": "basketball",
-      "home": "Siena Women",
-      "away": "Iona (W)",
-      "startTime": "2027-01-01T18:00:00+00:00",
-      "selection": "AWAY",
-      "baseline": 1.1429,
       "recorded_at": "2027-01-01T16:45:16.631934+00:00",
       "price_source": "selection.odds"
     },
@@ -3008,270 +2547,6 @@
       "recorded_at": "2027-01-01T16:45:16.631934+00:00",
       "price_source": "selection.odds"
     },
-    "207143858:HOME": {
-      "eventId": "207143858",
-      "sport": "soccer",
-      "home": "Feyenoord (Potter)",
-      "away": "Galatasaray (Viper)",
-      "startTime": "2027-01-01T17:45:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.3,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143858:AWAY": {
-      "eventId": "207143858",
-      "sport": "soccer",
-      "home": "Feyenoord (Potter)",
-      "away": "Galatasaray (Viper)",
-      "startTime": "2027-01-01T17:45:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.9,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143984:HOME": {
-      "eventId": "207143984",
-      "sport": "soccer",
-      "home": "Bayern (Kratos)",
-      "away": "Arsenal (Jack)",
-      "startTime": "2027-01-01T17:45:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.625,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143984:AWAY": {
-      "eventId": "207143984",
-      "sport": "soccer",
-      "home": "Bayern (Kratos)",
-      "away": "Arsenal (Jack)",
-      "startTime": "2027-01-01T17:45:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.3,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180215:HOME": {
-      "eventId": "207180215",
-      "sport": "soccer",
-      "home": "Bayern (Mani)",
-      "away": "Liverpool (Lukapaja)",
-      "startTime": "2027-01-01T17:47:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.1,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180215:AWAY": {
-      "eventId": "207180215",
-      "sport": "soccer",
-      "home": "Bayern (Mani)",
-      "away": "Liverpool (Lukapaja)",
-      "startTime": "2027-01-01T17:47:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.45,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180197:HOME": {
-      "eventId": "207180197",
-      "sport": "soccer",
-      "home": "PSG (DEKSON)",
-      "away": "Real Madrid (Sena)",
-      "startTime": "2027-01-01T17:47:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.4,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180197:AWAY": {
-      "eventId": "207180197",
-      "sport": "soccer",
-      "home": "PSG (DEKSON)",
-      "away": "Real Madrid (Sena)",
-      "startTime": "2027-01-01T17:47:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.15,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143298:HOME": {
-      "eventId": "207143298",
-      "sport": "soccer",
-      "home": "Roma (SPARTAN)",
-      "away": "Galatasaray (INSTINCT)",
-      "startTime": "2027-01-01T17:53:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.8,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143298:AWAY": {
-      "eventId": "207143298",
-      "sport": "soccer",
-      "home": "Roma (SPARTAN)",
-      "away": "Galatasaray (INSTINCT)",
-      "startTime": "2027-01-01T17:53:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.4,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180234:HOME": {
-      "eventId": "207180234",
-      "sport": "soccer",
-      "home": "A.Madrid (Firminho)",
-      "away": "PSG (DEKSON)",
-      "startTime": "2027-01-01T17:59:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.7273,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180234:AWAY": {
-      "eventId": "207180234",
-      "sport": "soccer",
-      "home": "A.Madrid (Firminho)",
-      "away": "PSG (DEKSON)",
-      "startTime": "2027-01-01T17:59:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.8,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180225:HOME": {
-      "eventId": "207180225",
-      "sport": "soccer",
-      "home": "Real Madrid (Sena)",
-      "away": "Bayern (Mani)",
-      "startTime": "2027-01-01T17:59:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.2,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180225:AWAY": {
-      "eventId": "207180225",
-      "sport": "soccer",
-      "home": "Real Madrid (Sena)",
-      "away": "Bayern (Mani)",
-      "startTime": "2027-01-01T17:59:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.3,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143316:HOME": {
-      "eventId": "207143316",
-      "sport": "soccer",
-      "home": "Bayern (MJ)",
-      "away": "Barcelona (ASSAULT)",
-      "startTime": "2027-01-01T18:01:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.25,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143316:AWAY": {
-      "eventId": "207143316",
-      "sport": "soccer",
-      "home": "Bayern (MJ)",
-      "away": "Barcelona (ASSAULT)",
-      "startTime": "2027-01-01T18:01:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.875,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143319:HOME": {
-      "eventId": "207143319",
-      "sport": "soccer",
-      "home": "Juventus (DEZZY)",
-      "away": "Dortmund (GUARDIAN)",
-      "startTime": "2027-01-01T18:08:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.7,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143319:AWAY": {
-      "eventId": "207143319",
-      "sport": "soccer",
-      "home": "Juventus (DEZZY)",
-      "away": "Dortmund (GUARDIAN)",
-      "startTime": "2027-01-01T18:08:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.4,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180238:HOME": {
-      "eventId": "207180238",
-      "sport": "soccer",
-      "home": "Bayern (Mani)",
-      "away": "A.Madrid (Firminho)",
-      "startTime": "2027-01-01T18:11:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.6,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180238:AWAY": {
-      "eventId": "207180238",
-      "sport": "soccer",
-      "home": "Bayern (Mani)",
-      "away": "A.Madrid (Firminho)",
-      "startTime": "2027-01-01T18:11:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.05,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180240:HOME": {
-      "eventId": "207180240",
-      "sport": "soccer",
-      "home": "Liverpool (Lukapaja)",
-      "away": "Real Madrid (Sena)",
-      "startTime": "2027-01-01T18:11:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.875,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207180240:AWAY": {
-      "eventId": "207180240",
-      "sport": "soccer",
-      "home": "Liverpool (Lukapaja)",
-      "away": "Real Madrid (Sena)",
-      "startTime": "2027-01-01T18:11:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.05,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143321:HOME": {
-      "eventId": "207143321",
-      "sport": "soccer",
-      "home": "Real Madrid (JAEGER)",
-      "away": "A.Madrid (MATRIX)",
-      "startTime": "2027-01-01T18:16:00+00:00",
-      "selection": "HOME",
-      "baseline": 2.2,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207143321:AWAY": {
-      "eventId": "207143321",
-      "sport": "soccer",
-      "home": "Real Madrid (JAEGER)",
-      "away": "A.Madrid (MATRIX)",
-      "startTime": "2027-01-01T18:16:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.625,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
     "206464078:HOME": {
       "eventId": "206464078",
       "sport": "soccer",
@@ -3291,28 +2566,6 @@
       "startTime": "2027-01-01T20:00:00+00:00",
       "selection": "AWAY",
       "baseline": 4.5,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207134061:HOME": {
-      "eventId": "207134061",
-      "sport": "basketball",
-      "home": "PHI 76ers (Pakapaka)",
-      "away": "MIN Timberwolves (Bazuka)",
-      "startTime": "2027-01-01T18:30:00+00:00",
-      "selection": "HOME",
-      "baseline": 1.5,
-      "recorded_at": "2027-01-01T17:44:28.429965+00:00",
-      "price_source": "selection.odds"
-    },
-    "207134061:AWAY": {
-      "eventId": "207134061",
-      "sport": "basketball",
-      "home": "PHI 76ers (Pakapaka)",
-      "away": "MIN Timberwolves (Bazuka)",
-      "startTime": "2027-01-01T18:30:00+00:00",
-      "selection": "AWAY",
-      "baseline": 2.4,
       "recorded_at": "2027-01-01T17:44:28.429965+00:00",
       "price_source": "selection.odds"
     },
@@ -5536,6 +4789,138 @@
       "selection": "AWAY",
       "baseline": 1.4,
       "recorded_at": "2027-01-01T23:44:09.805915+00:00",
+      "price_source": "selection.odds"
+    },
+    "207172225:HOME": {
+      "eventId": "207172225",
+      "sport": "tennis",
+      "home": "Maria Timofeeva",
+      "away": "Jil Teichmann",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.5714,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "207172225:AWAY": {
+      "eventId": "207172225",
+      "sport": "tennis",
+      "home": "Maria Timofeeva",
+      "away": "Jil Teichmann",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.25,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "207172229:HOME": {
+      "eventId": "207172229",
+      "sport": "tennis",
+      "home": "Shuai Zhang",
+      "away": "Elizara Yaneva",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.5,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "207172229:AWAY": {
+      "eventId": "207172229",
+      "sport": "tennis",
+      "home": "Shuai Zhang",
+      "away": "Elizara Yaneva",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 2.5,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "207174985:HOME": {
+      "eventId": "207174985",
+      "sport": "tennis",
+      "home": "Dane Sweeny",
+      "away": "Lloyd Harris",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.5,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "207174985:AWAY": {
+      "eventId": "207174985",
+      "sport": "tennis",
+      "home": "Dane Sweeny",
+      "away": "Lloyd Harris",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.5,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "207174991:HOME": {
+      "eventId": "207174991",
+      "sport": "tennis",
+      "home": "Aidan Mayo",
+      "away": "Benjamin Bonzi",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.75,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "207174991:AWAY": {
+      "eventId": "207174991",
+      "sport": "tennis",
+      "home": "Aidan Mayo",
+      "away": "Benjamin Bonzi",
+      "startTime": "2027-01-02T03:00:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.4,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "206521553:HOME": {
+      "eventId": "206521553",
+      "sport": "tennis",
+      "home": "Flavio Cobolli",
+      "away": "Holger Rune",
+      "startTime": "2027-01-02T03:30:00+00:00",
+      "selection": "HOME",
+      "baseline": 2.2,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "206521553:AWAY": {
+      "eventId": "206521553",
+      "sport": "tennis",
+      "home": "Flavio Cobolli",
+      "away": "Holger Rune",
+      "startTime": "2027-01-02T03:30:00+00:00",
+      "selection": "AWAY",
+      "baseline": 1.6667,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "206636121:HOME": {
+      "eventId": "206636121",
+      "sport": "volleyball",
+      "home": "Osaka Marvelous (W)",
+      "away": "Himeji Victorina (W)",
+      "startTime": "2027-01-02T03:05:00+00:00",
+      "selection": "HOME",
+      "baseline": 1.3636,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
+      "price_source": "selection.odds"
+    },
+    "206636121:AWAY": {
+      "eventId": "206636121",
+      "sport": "volleyball",
+      "home": "Osaka Marvelous (W)",
+      "away": "Himeji Victorina (W)",
+      "startTime": "2027-01-02T03:05:00+00:00",
+      "selection": "AWAY",
+      "baseline": 3.0,
+      "recorded_at": "2027-01-02T00:44:06.550808+00:00",
       "price_source": "selection.odds"
     }
   }
